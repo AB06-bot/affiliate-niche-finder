@@ -1,0 +1,15 @@
+{
+  "name": "mcpgirl",
+  "owner": {
+    "name": "MCP Girl",
+    "url": "https://mcpgirl.com"
+  },
+  "description": "MCP Girl's Claude plugins for affiliate marketers, niche-site builders, and solo content creators.",
+  "plugins": [
+    {
+      "name": "affiliate-niche-finder",
+      "source": "./plugins/affiliate-niche-finder",
+      "description": "Discover low-competition buyer keywords, zero-click AI Overview risk scores, matching affiliate networks, and 3-page MVP site blueprints—zero API keys required."
+    }
+  ]
+}

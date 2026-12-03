@@ -1,0 +1,19 @@
+{
+  "name": "affiliate-niche-finder",
+  "displayName": "Affiliate Niche & Keyword Gap Finder",
+  "version": "1.0.0",
+  "description": "Discover low-competition buyer keywords, zero-click AI Overview risk scores, matching affiliate networks, and 3-page MVP site blueprints—zero API keys required.",
+  "author": {
+    "name": "MCP Girl",
+    "url": "https://mcpgirl.com"
+  },
+  "homepage": "https://mcpgirl.com",
+  "repository": "https://github.com/AB06-bot/affiliate-niche-finder",
+  "documentationUrl": "https://mcpgirl.com/plugins/affiliate-niche-finder",
+  "supportUrl": "https://mcpgirl.com/support",
+  "privacyPolicyUrl": "https://mcpgirl.com/privacy",
+  "termsOfServiceUrl": "https://mcpgirl.com/terms",
+  "icon": "./logo.png",
+  "license": "MIT",
+  "keywords": ["affiliate-marketing", "keyword-research", "niche-finder", "seo", "monetization", "content-strategy", "ai-overviews", "solopreneur"]
+}
