@@ -168,7 +168,7 @@ for (const { path, need } of FILES) {
   }
 }
 const skillText = existsSync(rel(FILES[0].path)) ? readFileSync(rel(FILES[0].path), "utf8") : "";
-check(/name:\s*affiliate-niche-finder\s*$/m.test(skillText), "SKILL.md: name is affiliate-niche-finder");
+check(/^name:\s*niche-gap-finder\s*$/m.test(skillText), "SKILL.md: name matches folder (niche-gap-finder)");
 check(/\$ARGUMENTS/.test(existsSync(rel(FILES[1].path)) ? readFileSync(rel(FILES[1].path), "utf8") : ""), "niche-gap.md: uses $ARGUMENTS");
 
 // ---- report -------------------------------------------------------------------

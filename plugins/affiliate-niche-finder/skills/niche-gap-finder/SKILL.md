@@ -1,5 +1,5 @@
 ---
-name: affiliate-niche-finder
+name: niche-gap-finder
 description: Use when the user asks to find an affiliate niche, buyer-intent keyword gaps, zero-click AI Overview risk, matching affiliate programs, or an MVP niche-site blueprint for a seed topic or domain. Runs a fixed 4-step analysis using only reasoning, with no external lookups.
 ---
 
