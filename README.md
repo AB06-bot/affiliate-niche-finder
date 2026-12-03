@@ -1,0 +1,1 @@
+# affiliate-niche-finder
