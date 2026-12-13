@@ -11,7 +11,7 @@ This skill turns a single seed topic (for example "home espresso", "solo 401k", 
 
 - Work entirely from your own knowledge and reasoning. Do not browse, fetch pages, or call other tools as part of this workflow.
 - Present every competition, volume, payout, and cookie figure as an **estimate**, and tell the user to confirm current numbers in the program's own terms before committing.
-- Mention companies, registrars, and affiliate networks neutrally, as options to compare. Never rank one as "the best", never include referral links, tracking codes, or sponsored placements.
+- Mention companies, registrars, and affiliate networks neutrally, as options to compare. Never rank one as "the best", never include referral URLs, tracking codes, or sponsored placements.
 - If the seed topic is in a regulated or sensitive space (health, finance, legal, gambling, weapons, adult), add a short note that the user should follow the relevant advertising and disclosure rules and may need expert review.
 - If the user supplies a domain instead of a topic, infer the likely topic from the domain name and say which topic you inferred.
 - Always run all four steps, in order, and use the headings and tables below so the output is consistent from run to run.
@@ -65,9 +65,9 @@ Produce a concrete **3-page starter blueprint** for the single strongest sub-nic
 
 **Page 1: Interactive tool page (the money page)**
 
-- Above the fold: a deterministic JavaScript calculator or comparison widget. List every input field, its unit and default value, the exact formula or decision logic, and the outputs shown. The same inputs must always give the same outputs.
+- Above the fold: a deterministic client-side calculator or comparison widget. List every input field, its unit and default value, the exact formula or decision logic, and the outputs shown. The same inputs must always give the same outputs.
 - Below the tool: 600 to 1,000+ words that explain the formula step by step, include at least one worked example table with real-looking sample inputs and results, and state the assumptions and limits.
-- Cite primary data sources by name where they apply, for example IRS.gov for tax rules, BLS.gov for wages and prices, Census.gov for demographics, or the relevant government or standards body for the topic. Tell the user to verify the current figures before publishing.
+- Cite primary data sources by name where they apply, for example the IRS for tax rules, the Bureau of Labor Statistics for wages and prices, the Census Bureau for demographics, or the relevant government or standards body for the topic. Tell the user to verify the current figures before publishing.
 
 **Page 2: Comparison matrix page**
 
@@ -75,13 +75,13 @@ Produce a concrete **3-page starter blueprint** for the single strongest sub-nic
 
 **Page 3: Pillar buying guide**
 
-- A decision-focused guide that links to the tool and the comparison page.
+- A decision-focused guide that points readers to the tool and the comparison page.
 
 **Supporting guides (3 to 5):** list titles, the target keyword, and the search intent each one serves.
 
-**Required trust and legal pages:** About, Contact, Privacy Policy, Terms of Use, and an FTC Affiliate Disclosure. Note that the disclosure must also appear near affiliate links on each page, not only on its own page.
+**Required trust and legal pages:** About, Contact, Privacy Policy, Terms of Use, and an FTC Affiliate Disclosure. Note that the disclosure must also appear near every affiliate button or text referral on each page, not only on its own page.
 
-**Domain naming formula:** suggest a three-word, exact-intent `.com` using the pattern `[qualifier] + [topic] + [tool word]` (for example, qualifier words like "smart", "true", or "my"; tool words like "calculator", "compare", or "planner"). Give 5 example names, tell the user to check availability themselves, and mention neutrally that flat-rate or at-cost registrars such as Cloudflare Registrar and Porkbun are among the options worth comparing.
+**Domain naming formula:** suggest a three-word, exact-intent dot-com name using the pattern `[qualifier] + [topic] + [tool word]` (for example, qualifier words like "smart", "true", or "my"; tool words like "calculator", "compare", or "planner"). Give 5 example names, tell the user to check availability themselves, and mention neutrally that flat-rate or at-cost registrars such as Cloudflare Registrar and Porkbun are among the options worth comparing.
 
 ## Final summary
 

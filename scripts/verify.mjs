@@ -118,9 +118,11 @@ if (existsSync(rel(README))) {
   const n = proseWords(md);
   check(n >= 40, `${README}: ${n} non-code prose words (min 40)`);
   if (n < 250 || n > 350) console.warn(`note: ${README} has ${n} prose words (target 250–350)`);
-  for (const s of ["Overview", "Installation", "Usage Examples", "How It Works", "Data Handling", "Support"]) {
+  for (const s of ["Overview", "Usage Examples", "How It Works", "Data Handling", "Support"]) {
     check(new RegExp(`^##\\s+${s}`, "m").test(md), `${README}: section "${s}"`);
   }
+  // Directory policy: install steps belong in the top-level README only.
+  check(!/^##\s+Install/m.test(md), `${README}: no install section`);
 } else fail(`${README}: missing`);
 
 // ---- Frontmatter + content compliance ----------------------------------------
@@ -169,7 +171,24 @@ for (const { path, need } of FILES) {
 }
 const skillText = existsSync(rel(FILES[0].path)) ? readFileSync(rel(FILES[0].path), "utf8") : "";
 check(/^name:\s*niche-gap-finder\s*$/m.test(skillText), "SKILL.md: name matches folder (niche-gap-finder)");
-check(/\$ARGUMENTS/.test(existsSync(rel(FILES[1].path)) ? readFileSync(rel(FILES[1].path), "utf8") : ""), "niche-gap.md: uses $ARGUMENTS");
+// Directory policy: no commands, web addresses or variables in the plugin's own files.
+// (The repository's top-level README and plugin.json link fields may keep them.)
+const POLICY = [
+  [/https?:\/\//i, "web address"],
+  [/\b[\w-]+\.(com|net|org|gov|io|work)\b/i, "bare domain"],
+  [/\$[A-Z_]{2,}/, "variable"],
+  [/\b(npm|npx|pip|curl|wget|git clone)\b/i, "shell or package command"],
+  [/\/plugin\s+(install|marketplace)/i, "install step"],
+  [/\blinks?\b/i, "the word link"],
+];
+for (const f of [README, ...FILES.map((x) => x.path)]) {
+  if (!existsSync(rel(f))) continue;
+  const text = readFileSync(rel(f), "utf8");
+  for (const [re, label] of POLICY) {
+    const hit = text.match(re);
+    check(!hit, `${f}: no ${label}${hit ? ` (found "${hit[0]}")` : ""}`);
+  }
+}
 
 // ---- report -------------------------------------------------------------------
 for (const p of passes) console.log(`  ok   ${p}`);
